@@ -1,0 +1,128 @@
+{
+  "date_range": "2009-12-01 to 2011-12-09",
+  "fact_rows": 1024825,
+  "invoices": 39516,
+  "customers": 5852,
+  "products": 4877,
+  "countries": 43,
+  "revenue": 20050664.82,
+  "units": 11367747,
+  "aov": 507.41,
+  "orders_per_customer": 6.25,
+  "repeat_customers": 4234,
+  "repeat_rate": 0.7235,
+  "repeat_revenue_share": 0.967704,
+  "one_time_customers": 1618,
+  "missing_customer_rows_share": 0.228452,
+  "missing_customer_revenue_share": 0.133352,
+  "uk_revenue_share": 0.8566,
+  "top5_countries": [
+    {
+      "Country": "United Kingdom",
+      "Revenue": 17176166.36,
+      "RevenueShare": 0.8566
+    },
+    {
+      "Country": "EIRE",
+      "Revenue": 628546.94,
+      "RevenueShare": 0.0313
+    },
+    {
+      "Country": "Netherlands",
+      "Revenue": 549951.01,
+      "RevenueShare": 0.0274
+    },
+    {
+      "Country": "Germany",
+      "Revenue": 388271.08,
+      "RevenueShare": 0.0194
+    },
+    {
+      "Country": "France",
+      "Revenue": 316750.71,
+      "RevenueShare": 0.0158
+    }
+  ],
+  "yoy_2010": 9314141.95,
+  "yoy_2011": 9273154.0,
+  "yoy_growth_like_for_like": -0.004401,
+  "best_month": {
+    "month": "2011-11",
+    "revenue": 1452112.69
+  },
+  "worst_month": {
+    "month": "2011-02",
+    "revenue": 507783.42
+  },
+  "champions": {
+    "customers": 1280,
+    "customer_share": 0.2187,
+    "revenue_share": 0.681
+  },
+  "retention": {
+    "1": 0.2304,
+    "2": 0.2329,
+    "3": 0.2463,
+    "6": 0.2187,
+    "12": 0.2239
+  },
+  "best_cohort_m1": {
+    "cohort": "2009-12",
+    "retention": 0.3502
+  },
+  "cohorts_count": 25,
+  "top_products": [
+    {
+      "StockCode": "22423",
+      "Description": "REGENCY CAKESTAND 3 TIER",
+      "Revenue": 344069.3,
+      "Units": 27536
+    },
+    {
+      "StockCode": "85123A",
+      "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "Revenue": 262768.47,
+      "Units": 96027
+    },
+    {
+      "StockCode": "85099B",
+      "Description": "JUMBO BAG RED WHITE SPOTTY",
+      "Revenue": 183136.14,
+      "Units": 98175
+    },
+    {
+      "StockCode": "23843",
+      "Description": "PAPER CRAFT , LITTLE BIRDIE",
+      "Revenue": 168469.6,
+      "Units": 80995
+    },
+    {
+      "StockCode": "47566",
+      "Description": "PARTY BUNTING",
+      "Revenue": 149109.35,
+      "Units": 28362
+    }
+  ],
+  "quality": [
+    {
+      "check": "rows in the two sheets",
+      "value": "1,067,371"
+    },
+    {
+      "check": "date range",
+      "value": "2009-12-01 to 2011-12-09"
+    },
+    {
+      "check": "cancellation rows (invoice starts with C)",
+      "value": "19,494"
+    },
+    {
+      "check": "value of cancelled lines",
+      "value": "-1,526,667.86"
+    },
+    {
+      "check": "rows without a Customer ID",
+      "value": "243,007"
+    }
+  ]
+}

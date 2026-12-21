@@ -1,0 +1,9 @@
+step,rows_left,rows_removed,notes
+0. raw rows (both sheets),1067371,0,
+1. drop exact duplicate rows,1055238,12133,12133 duplicates
+2. drop cancellations (invoice starts with C),1035805,19433,19433 rows
+3. drop non-product stock codes,1030930,4875,"4875 rows (postage, adjustments, charges, vouchers, tests)"
+4. drop Quantity <= 0,1027504,3426,3426 rows
+5. drop Price <= 0,1024825,2679,"2679 rows (free items, errors)"
+6. drop rows without a date,1024825,0,0 rows
+7. keep rows with no Customer ID,1024825,0,"234,123 rows (22.8%) have no customer id and 13.3% of revenue; kept for revenue totals, excluded from customer analysis"

@@ -1,0 +1,6 @@
+check,value
+rows in the two sheets,"1,067,371"
+date range,2009-12-01 to 2011-12-09
+cancellation rows (invoice starts with C),"19,494"
+value of cancelled lines,"-1,526,667.86"
+rows without a Customer ID,"243,007"
