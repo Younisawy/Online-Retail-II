@@ -1,0 +1,6 @@
+data/*
+!data/processed/
+data/processed/fact_sales.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
