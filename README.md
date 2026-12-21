@@ -14,6 +14,15 @@ Data: [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+i
 4. Do customers come back after their first order?
 5. What is missing from the data that would change the answers?
 
+## How the work goes
+
+1. `src/clean.py` turns the two Excel sheets into one clean table and writes down how many rows each rule removed.
+2. `src/analysis.py` builds the revenue tables, the RFM segments, the cohorts and `metrics.json` from that table.
+3. `src/make_figures.py` draws the four charts in `figures/`.
+4. `notebooks/online_retail_analysis.ipynb` walks through the same analysis, with the output of every step in the notebook.
+5. The same cleaned data is loaded into Tableau and published, and into Power BI with Power Query steps and DAX measures.
+6. Every number in this README comes from `data/processed/metrics.json`, so the text and the code cannot drift apart.
+
 ## What is in the repo
 
 ```
@@ -28,12 +37,17 @@ powerbi/
   dax_measures.md   the DAX measures, ready to paste
   build_steps.md    how to build the report
 tableau/
-  online_retail_ii.twbx   the workbook behind the published dashboard
+  online_retail_ii.twb    the workbook behind the published dashboard
   tableau_steps.md  how to build the dashboard
 figures/            the four charts from the analysis
 images/             screenshots of the two dashboards
-data/               not in git, download the Excel file yourself
+data/processed/     the small outputs of the two scripts: cleaning_steps,
+                    data_quality, monthly_revenue, country_revenue,
+                    product_revenue, rfm_segments, cohort_retention,
+                    retention_curve, metrics.json and the dim_ tables
 ```
+
+Not in the repo: `data/online_retail_II.xlsx` (45 MB, the raw download) and `data/processed/fact_sales.csv` (95 MB, one row per clean line). `src/clean.py` rebuilds both from the UCI file, so nothing here depends on a file you cannot get.
 
 ## Cleaning
 
@@ -107,7 +121,7 @@ The same cleaned data goes into two dashboards.
 
 ![Tableau dashboard](images/tableau-dashboard.png)
 
-The map leaves the United Kingdom out on purpose. At 85.7% of revenue it would colour the whole thing one shade and hide every other market. The workbook is `tableau/online_retail_ii.twbx` and it reads the two CSVs in `data/processed`, so run `clean.py` and `analysis.py` before you open it. The build steps are in `tableau/tableau_steps.md`.
+The map leaves the United Kingdom out on purpose. At 85.7% of revenue it would colour the whole thing one shade and hide every other market. The workbook is `tableau/online_retail_ii.twb` and it reads the two CSVs in `data/processed`, so run `clean.py` and `analysis.py` before you open it. The build steps are in `tableau/tableau_steps.md`.
 
 ### Power BI
 
@@ -153,4 +167,4 @@ python src/make_figures.py # charts
 jupyter notebook notebooks/online_retail_analysis.ipynb
 ```
 
-`data/processed/metrics.json` holds every number used in this README, so the text and the code cannot drift apart.
+`data/processed/metrics.json` holds every number used in this README. The small tables in `data/processed/` are already committed, so you can read the outputs without running anything; only `fact_sales.csv` and the raw Excel file have to be rebuilt.
